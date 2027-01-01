@@ -140,7 +140,7 @@ class VersionManager(val workingDirectory: File) {
     }
 
     fun available(): List<OverportRelease> {
-        val url = "https://ovrp.crx.moe/api/v1/releases/index"
+        val url = "https://raw.githubusercontent.com/ovrport/blobs/master/index.json"
 
         runCatching {
             val resultBytes = HttpUtil.download(url)
